@@ -1,0 +1,281 @@
+type: collection.insomnia.rest/5.0
+name: Scratch Pad
+meta:
+  id: wrk_scratchpad
+  created: 1756465990651
+  modified: 1756465990651
+  description: ""
+collection:
+  - name: Loja
+    meta:
+      id: fld_de40de83b739449abaa93acb06196a32
+      created: 1758286884205
+      modified: 1758288306424
+      sortKey: -1758286884205
+      description: ""
+    children:
+      - name: Produtos
+        meta:
+          id: fld_c058c193af054b0f99b81e3ad97f380c
+          created: 1758288316905
+          modified: 1758288316905
+          sortKey: -1758288316905
+          description: ""
+        children:
+          - url: http://localhost:3000/produto
+            name: listar
+            meta:
+              id: req_7e18fee488a94d659a106b0591ad906b
+              created: 1758288073853
+              modified: 1758289728561
+              isPrivate: false
+              description: ""
+              sortKey: -1758288324419
+            method: GET
+            body:
+              mimeType: application/json
+              text: ""
+            headers:
+              - name: Content-Type
+                value: application/json
+              - name: User-Agent
+                value: insomnia/11.6.1
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:3000/produto:1
+            name: buscar
+            meta:
+              id: req_7ed208ecb1324a93bcdd60c9976c8828
+              created: 1758288386538
+              modified: 1758291718295
+              isPrivate: false
+              description: ""
+              sortKey: -1758288386538
+            method: GET
+            body:
+              mimeType: application/json
+              text: ""
+            headers:
+              - name: Content-Type
+                value: application/json
+              - name: User-Agent
+                value: insomnia/11.6.1
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:3000/produto
+            name: cadastrar
+            meta:
+              id: req_e189997873664c309b198c5b626d5d92
+              created: 1758288394605
+              modified: 1758290779805
+              isPrivate: false
+              description: ""
+              sortKey: -1758288394605
+            method: POST
+            body:
+              mimeType: application/json
+              text: |
+                {
+                  "nome": "Camiseta",
+                  "preco": 40.00,
+                  "quantidade": 10
+                }
+            headers:
+              - name: Content-Type
+                value: application/json
+              - name: User-Agent
+                value: insomnia/11.6.1
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+      - name: Clientes
+        meta:
+          id: fld_1121301f57c7418b8396d317588641ef
+          created: 1758288828005
+          modified: 1758288831736
+          sortKey: -1758288828005
+          description: ""
+        children:
+          - url: http://localhost:3000/cliente
+            name: listar
+            meta:
+              id: req_3d595d3c4543492ca466fea2c0808af1
+              created: 1758288834132
+              modified: 1758290537295
+              isPrivate: false
+              description: ""
+              sortKey: -1758288834132
+            method: GET
+            headers:
+              - name: User-Agent
+                value: insomnia/11.6.1
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:3000/cliente
+            name: cadastrar
+            meta:
+              id: req_efc79e4661a045e49336e1a1e8cd8f11
+              created: 1758288846266
+              modified: 1758290522625
+              isPrivate: false
+              description: ""
+              sortKey: -1758288846266
+            method: POST
+            body:
+              mimeType: application/json
+              text: |-
+                {
+                  "nome": "João",
+                  "cpf": "12345678900"
+                }
+            headers:
+              - name: Content-Type
+                value: application/json
+              - name: User-Agent
+                value: insomnia/11.6.1
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:3000/cliente
+            name: buscar
+            meta:
+              id: req_a81207819b474397870f50236e0c2465
+              created: 1758288860733
+              modified: 1758290335663
+              isPrivate: false
+              description: ""
+              sortKey: -1758288860733
+            method: GET
+            headers:
+              - name: User-Agent
+                value: insomnia/11.6.1
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+      - name: Pedidos
+        meta:
+          id: fld_e7a2d8b71e3e46d289dc17e89b07ddab
+          created: 1758289208676
+          modified: 1758289208676
+          sortKey: -1758289208676
+          description: ""
+        children:
+          - url: http://localhost:3000/pedido:1
+            name: listar
+            meta:
+              id: req_6085b067ede4496d95b3d99072482b9f
+              created: 1758289211454
+              modified: 1758289988915
+              isPrivate: false
+              description: ""
+              sortKey: -1758289211454
+            method: GET
+            headers:
+              - name: User-Agent
+                value: insomnia/11.6.1
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:3000/pedido
+            name: buscar
+            meta:
+              id: req_98b85281685b43b3b3cd3cb69d1987d9
+              created: 1758289408220
+              modified: 1758289956201
+              isPrivate: false
+              description: ""
+              sortKey: -1758289408220
+            method: GET
+            headers:
+              - name: User-Agent
+                value: insomnia/11.6.1
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:3000/pedido
+            name: cadastrar
+            meta:
+              id: req_034e20e99436481ab52de2a720046c16
+              created: 1758289415698
+              modified: 1758290551268
+              isPrivate: false
+              description: ""
+              sortKey: -1758289415698
+            method: POST
+            body:
+              mimeType: application/json
+              text: |-
+                {
+                	nome: "camiseta preta basica",
+                	preco: 39.00,
+                	quantidade: 15
+                }
+            headers:
+              - name: Content-Type
+                value: application/json
+              - name: User-Agent
+                value: insomnia/11.6.1
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+cookieJar:
+  name: Default Jar
+  meta:
+    id: jar_99d30891da4bdcebc63947a8fc17f076de878684
+    created: 1756466043645
+    modified: 1756466043645
+environments:
+  name: Base Environment
+  meta:
+    id: env_99d30891da4bdcebc63947a8fc17f076de878684
+    created: 1756466043473
+    modified: 1756466043473
+    isPrivate: false
